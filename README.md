@@ -6,7 +6,7 @@ CRUD de usuários, categorias e produtos, autenticação com JWT, migrations, te
 
 ## Equipe
 
-- evelin thalita florencio leite
+- Evelin Thalita Florencio Leite
 - Vicente Albuquerque Campos
 
 ## Tecnologias
